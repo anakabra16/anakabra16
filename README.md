@@ -1,150 +1,193 @@
 
-<!-- ==================== HEADER ==================== -->
+<h1 align="center">♡ A N A &nbsp; K A B R A ♡</h1>
+
+<h3 align="center">Security Researcher in the Making</h3>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:831843,50:DB2777,100:F9A8D4&amp;height=220&amp;section=header&amp;text=Ana%20Kabra&amp;fontSize=55&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Aspiring%20Security%20Researcher&amp;descAlignY=58&amp;descSize=20" alt="Ana Kabra"/>
+  B.Tech Computer Science & Engineering<br>
+  Cybersecurity Enthusiast · National-Level Karate Athlete
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;pause=1000&amp;color=F472B6&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Think.+Break.+Learn.+Secure.;Cybersecurity+%26+Security+Research;National-Level+Karate+Athlete" alt="Typing animation"/>
+  <a href="https://www.linkedin.com/in/ana-kabra-543056377/">LinkedIn</a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/anakabra16">GitHub</a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/anakabra16?tab=repositories">Portfolio</a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ana-kabra-543056377/">
-    <img src="https://img.shields.io/badge/LinkedIn-DB2777?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/anakabra16">
-    <img src="https://img.shields.io/badge/GitHub-831843?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=anakabra16&amp;style=for-the-badge&amp;color=db2777&amp;label=VISITORS" alt="Visitors"/>
-</p>
-
-<p align="center">
-  <i>Curiosity is my strength. Discipline is my foundation.</i>
+  <i>Soft aesthetic. Analytical mind. Relentless curiosity.</i>
 </p>
 
 ---
 
-<!-- ==================== ABOUT ME ==================== -->
+<h2 align="center">01 ✦ Behind the Terminal</h2>
 
-<h2 align="center">🎀 &nbsp; 01 / WHOAMI</h2>
+```python
+class AnaKabra:
+    def __init__(self):
+        self.name = "Ana Kabra"
+        self.education = "B.Tech CSE @ UPES"
+        self.domain = "Cybersecurity"
+        self.aspiration = "Security Researcher"
 
-```text
-ana@security:~$ whoami
+        self.interests = [
+            "Vulnerability Research",
+            "Web Application Security",
+            "Enterprise Security",
+            "Memory Safety",
+            "Network Security"
+        ]
 
-Name       : Ana Kabra
-Education  : B.Tech CSE | UPES
-Focus      : Cybersecurity & Security Research
-Interests  : Web Security, Memory Safety,
-             Enterprise Security, Network Security
-Beyond Tech: National-Level Karate Athlete
+        self.beyond_tech = "National-Level Karate Athlete"
+        self.mindset = "Curiosity + Discipline + Consistency"
 
-ana@security:~$ echo "Always learning. Always evolving."
+    def philosophy(self):
+        return "Understand deeply. Question everything."
 ```
 
+I am a computer science student exploring the world of cybersecurity,
+driven by curiosity about how systems work, why vulnerabilities exist,
+and how technology can be made more secure.
+
+My journey combines practical security assessments, programming,
+technical experimentation and continuous learning.
+
+I believe cybersecurity is not simply about breaking systems.
+It is about understanding them well enough to protect them.
+
+---
+
+<h2 align="center">02 ✦ My Technical Arsenal</h2>
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| Programming | `Python` · `C` |
+| Web Application Security | `Burp Suite` · `DVWA` |
+| Network Security | `Nmap` · `Wireshark` |
+| Penetration Testing | `Metasploit Framework` |
+| Operating Systems | `Kali Linux` · `Linux` · `Windows` |
+| Enterprise Security | `Active Directory` · `Kerberos` |
+| Virtualization & Containers | `Docker` · `VirtualBox` |
+| Development | `Git` · `GitHub` · `VS Code` |
+
+<h4 align="center">Technical Areas of Interest</h4>
+
 <p align="center">
-  I am a computer science student exploring the intersection of<br/>
-  cybersecurity, programming and security research.
-  <br/><br/>
-  <b>Understanding how systems break is the first step<br/>
-  towards understanding how to secure them.</b>
+  Vulnerability Assessment<br>
+  Web Application Penetration Testing<br>
+  Network Traffic Analysis<br>
+  Memory Corruption & Mitigation<br>
+  Enterprise Security<br>
+  Security Automation
 </p>
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-
-<h2 align="center">⚡ &nbsp; 02 / SECURITY ARSENAL</h2>
-
-<h4 align="center">Programming &amp; Development</h4>
+<h2 align="center">03 ✦ The Security Archives</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode&amp;theme=dark" alt="Programming tools"/>
-</p>
-
-<h4 align="center">Systems &amp; Environments</h4>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,windows,docker&amp;theme=dark" alt="Operating systems and environments"/>
-</p>
-
-<h4 align="center">Security &amp; Analysis</h4>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-831843?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/Nmap-9D174D?style=for-the-badge" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Wireshark-BE185D?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/>
-  <img src="https://img.shields.io/badge/Metasploit-DB2777?style=for-the-badge&amp;logo=metasploit&amp;logoColor=white" alt="Metasploit"/>
-</p>
-
----
-
-<!-- ==================== PROJECTS ==================== -->
-
-<h2 align="center">🔐 &nbsp; 03 / SELECTED PROJECTS</h2>
-
-<p align="center">
-  <i>Practical security labs, technical explorations and vulnerability assessments.</i>
+  <i>Every project is an experiment. Every experiment is a lesson.</i>
 </p>
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>🛡️ Enterprise Active Directory</h3>
-      <img src="https://img.shields.io/badge/ENTERPRISE_SECURITY-831843?style=flat-square" alt="Enterprise Security"/>
-      <p>Controlled Active Directory security assessment and attack simulation.</p>
-      <p><code>Active Directory</code> <code>Kerberos</code></p>
+    <td width="50%" valign="top">
+      <h3>01 / Enterprise Active Directory</h3>
+      <b>Enterprise Security</b>
+      <p>
+        Controlled security assessment of an Active Directory
+        environment, exploring enterprise authentication and
+        security weaknesses.
+      </p>
+      <p>
+        <code>Active Directory</code>
+        <code>Kerberos</code>
+      </p>
       <a href="https://github.com/anakabra16/Enterprise-Active-Directory-Attack-Simulation">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>🧬 BufferGuard</h3>
-      <img src="https://img.shields.io/badge/MEMORY_SAFETY-831843?style=flat-square" alt="Memory Safety"/>
-      <p>Exploration of buffer overflow vulnerabilities and memory protection techniques.</p>
-      <p><code>Memory Safety</code> <code>Mitigation</code></p>
+    <td width="50%" valign="top">
+      <h3>02 / BufferGuard</h3>
+      <b>Memory Safety</b>
+      <p>
+        Exploring buffer overflow vulnerabilities, memory
+        corruption and security mitigation techniques.
+      </p>
+      <p>
+        <code>Buffer Overflow</code>
+        <code>Memory Protection</code>
+      </p>
       <a href="https://github.com/anakabra16?tab=repositories&amp;q=BufferGuard">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>🌐 DVWA Bug Bounty</h3>
-      <img src="https://img.shields.io/badge/WEB_SECURITY-831843?style=flat-square" alt="Web Security"/>
-      <p>Simulated bug bounty assessment within an intentionally vulnerable web application.</p>
-      <p><code>DVWA</code> <code>Burp Suite</code> <code>Docker</code></p>
+    <td width="50%" valign="top">
+      <h3>03 / DVWA Bug Bounty</h3>
+      <b>Web Application Security</b>
+      <p>
+        Simulated bug bounty assessment involving an
+        intentionally vulnerable web application.
+      </p>
+      <p>
+        <code>DVWA</code>
+        <code>Burp Suite</code>
+        <code>Docker</code>
+      </p>
       <a href="https://github.com/anakabra16/DVWA-Bug-Bounty-Simulation">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>💻 Windows Security Lab</h3>
-      <img src="https://img.shields.io/badge/SYSTEM_SECURITY-831843?style=flat-square" alt="System Security"/>
-      <p>Practical Windows vulnerability assessment in an isolated security lab.</p>
-      <p><code>Windows</code> <code>Metasploit</code></p>
+    <td width="50%" valign="top">
+      <h3>04 / Windows Security Lab</h3>
+      <b>System Security</b>
+      <p>
+        Practical vulnerability assessment and security
+        testing within an isolated Windows environment.
+      </p>
+      <p>
+        <code>Windows</code>
+        <code>Metasploit</code>
+      </p>
       <a href="https://github.com/anakabra16/Windows-7-Penetration-Testing-Lab">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>🔎 WAPT</h3>
-      <img src="https://img.shields.io/badge/APPLICATION_SECURITY-831843?style=flat-square" alt="Application Security"/>
-      <p>Hands-on web application penetration testing and vulnerability assessment.</p>
-      <p><code>Web Security</code> <code>VAPT</code></p>
+    <td width="50%" valign="top">
+      <h3>05 / WAPT</h3>
+      <b>Application Security</b>
+      <p>
+        Practical exploration of web application penetration
+        testing and vulnerability assessment.
+      </p>
+      <p>
+        <code>Web Security</code>
+        <code>VAPT</code>
+      </p>
       <a href="https://github.com/anakabra16?tab=repositories&amp;q=WAPT">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
-    <td width="50%" valign="top" align="center">
-      <h3>🕸️ Cybersecurity Journey</h3>
-      <img src="https://img.shields.io/badge/SECURITY_FUNDAMENTALS-831843?style=flat-square" alt="Security Fundamentals"/>
-      <p>A collection of practical security labs, technical notes and learning exercises.</p>
-      <p><code>Linux</code> <code>Networking</code></p>
+    <td width="50%" valign="top">
+      <h3>06 / Cybersecurity Journey</h3>
+      <b>Security Fundamentals</b>
+      <p>
+        A collection of hands-on security labs, technical
+        notes, investigations and learning exercises.
+      </p>
+      <p>
+        <code>Linux</code>
+        <code>Networking</code>
+        <code>Security</code>
+      </p>
       <a href="https://github.com/anakabra16/cybersecurity-journey">
-        <img src="https://img.shields.io/badge/View_Project-DB2777?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Project"/>
+        Explore Repository →
       </a>
     </td>
   </tr>
@@ -152,166 +195,134 @@ ana@security:~$ echo "Always learning. Always evolving."
 
 <p align="center">
   <a href="https://github.com/anakabra16?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-831843?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
+    View the Complete Archive →
   </a>
 </p>
 
 ---
 
-<!-- ==================== RESEARCH ==================== -->
+<h2 align="center">04 ✦ The Research Room</h2>
 
-<h2 align="center">🔬 &nbsp; 04 / RESEARCH RADAR</h2>
+I am particularly interested in the questions behind vulnerabilities,
+rather than simply the tools used to identify them.
 
-| Domain | Areas of Interest |
+| Research Domain | What I Want to Explore |
 | :--- | :--- |
-| 🌐 Application Security | Web vulnerabilities, secure development and security testing |
-| 🧬 Memory Safety | Buffer overflows, memory corruption and mitigation |
-| 🏢 Enterprise Security | Active Directory, authentication and access control |
-| 📡 Network Security | Network protocols and traffic analysis |
-| 🛡️ Defensive Security | Threat detection, monitoring and remediation |
-| ⚙️ Security Automation | Python-based security tools and workflows |
+| Application Security | Why insecure applications become vulnerable |
+| Memory Safety | How memory corruption occurs and can be prevented |
+| Enterprise Security | Authentication, authorization and trust relationships |
+| Defensive Security | How threats can be detected and mitigated |
+| Security Automation | How programming can improve security workflows |
+| Vulnerability Research | Root-cause analysis and responsible disclosure |
 
-<p align="center">
-  <i>Moving beyond tool usage towards understanding vulnerability root causes.</i>
-</p>
+> Finding a vulnerability is only the beginning.
+> Understanding its root cause is where research begins.
 
 ---
 
-<!-- ==================== CURRENT FOCUS ==================== -->
-
-<h2 align="center">🎯 &nbsp; 05 / CURRENT MISSION</h2>
+<h2 align="center">05 ✦ Currently Loading...</h2>
 
 ```yaml
-objective: Become a skilled security researcher
+current_mission:
 
-currently_exploring:
-  - Vulnerability analysis
-  - Security automation
-  - Memory safety
-  - Enterprise security
-  - Defensive security
+  learning:
+    - Advanced cybersecurity fundamentals
+    - Vulnerability analysis
+    - Security-focused programming
+    - Defensive security techniques
 
-future_goals:
-  - Build original cybersecurity tools
-  - Contribute to open-source security projects
-  - Publish reproducible security research
-  - Pursue cybersecurity research opportunities
+  building:
+    - Practical cybersecurity projects
+    - Technical security documentation
+    - Original security tools
 
-mindset: Progress over perfection
+  working_towards:
+    - Open-source contributions
+    - Cybersecurity internships
+    - Security research opportunities
+    - Reproducible technical research
+
+  status: "A work in progress, by choice."
 ```
 
 ---
 
-<!-- ==================== KARATE ==================== -->
+<h2 align="center">06 ✦ Beyond the Keyboard</h2>
 
-<h2 align="center">🥋 &nbsp; 06 / BEYOND THE TERMINAL</h2>
+<h3 align="center">National-Level Karate Athlete</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NATIONAL_LEVEL-KARATE_ATHLETE-DB2777?style=for-the-badge&amp;labelColor=831843" alt="National-Level Karate Athlete"/>
+  <i>Not every battle is fought behind a keyboard.</i>
 </p>
 
-<h3 align="center">Not every battle is fought behind a keyboard.</h3>
+Karate is an important part of who I am. It has taught me to remain
+focused under pressure, adapt to challenges and approach improvement
+with discipline and consistency.
+
+The same principles shape my approach to technology.
+
+| On the Mat | Behind the Terminal |
+| :--- | :--- |
+| Discipline | Consistent learning |
+| Precision | Attention to technical details |
+| Strategy | Analytical problem-solving |
+| Resilience | Debugging and overcoming setbacks |
+| Adaptability | Exploring unfamiliar technologies |
 
 <p align="center">
-  Karate has shaped my approach to challenges through<br/>
-  discipline, resilience, adaptability and precision.
-</p>
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🎯</h3>
-      <b>Focus</b>
-      <p>Clarity under pressure</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>🔥</h3>
-      <b>Resilience</b>
-      <p>Learning from setbacks</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>⚡</h3>
-      <b>Discipline</b>
-      <p>Consistency in practice</p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b><i>Discipline in combat. Precision in code.</i></b>
+  <b>Discipline in combat. Precision in code.</b>
 </p>
 
 ---
 
-<!-- ==================== STATISTICS ==================== -->
+<h2 align="center">07 ✦ My Ethical Code</h2>
 
-<h2 align="center">📊 &nbsp; 07 / GITHUB TELEMETRY</h2>
+```text
+01. Respect privacy.
+02. Test only with authorization.
+03. Document findings responsibly.
+04. Understand before exploiting.
+05. Learn without causing harm.
+06. Build with security in mind.
+```
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anakabra16&amp;show_icons=true&amp;hide_border=true&amp;bg_color=16101C&amp;title_color=F472B6&amp;text_color=FCE7F3&amp;icon_color=DB2777" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anakabra16&amp;layout=compact&amp;hide_border=true&amp;bg_color=16101C&amp;title_color=F472B6&amp;text_color=FCE7F3" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=anakabra16&amp;hide_border=true&amp;background=16101C&amp;ring=F472B6&amp;fire=DB2777&amp;currStreakLabel=F9A8D4&amp;sideLabels=F9A8D4&amp;dates=E9D5FF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="GitHub contribution streak"/>
-</p>
-
----
-
-<!-- ==================== ACTIVITY ==================== -->
-
-<h2 align="center">📈 &nbsp; 08 / ACTIVITY LOG</h2>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anakabra16&amp;bg_color=16101C&amp;color=F9A8D4&amp;line=DB2777&amp;point=FCE7F3&amp;area=true&amp;area_color=831843&amp;hide_border=true&amp;custom_title=Every%20Commit%20Counts" alt="GitHub activity graph"/>
-</p>
+All security assessments documented in this portfolio are intended
+for educational and research purposes within authorized or
+intentionally vulnerable environments.
 
 ---
 
-<!-- ==================== ETHICS ==================== -->
-
-<h2 align="center">🛡️ &nbsp; 09 / THE ETHICAL CODE</h2>
+<h2 align="center">08 ✦ Let's Build Something Meaningful</h2>
 
 <p align="center">
-  Security testing documented in this portfolio is intended<br/>
-  for educational and research purposes within authorized,<br/>
-  isolated or intentionally vulnerable environments.
+  Open to cybersecurity internships, research opportunities,<br>
+  open-source contributions and technical collaborations.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ethical_Testing-831843?style=flat-square" alt="Ethical Testing"/>
-  <img src="https://img.shields.io/badge/Responsible_Research-DB2777?style=flat-square" alt="Responsible Research"/>
-  <img src="https://img.shields.io/badge/Continuous_Learning-F9A8D4?style=flat-square&amp;color=BE185D" alt="Continuous Learning"/>
+  <b>
+    <a href="https://www.linkedin.com/in/ana-kabra-543056377/">
+      Connect on LinkedIn
+    </a>
+    &nbsp; ✦ &nbsp;
+    <a href="https://github.com/anakabra16">
+      Follow on GitHub
+    </a>
+  </b>
 </p>
 
 ---
-
-<!-- ==================== CONTACT ==================== -->
-
-<h2 align="center">💌 &nbsp; 10 / LET'S CONNECT</h2>
-
-<p align="center">
-  Open to cybersecurity internships, security research,<br/>
-  open-source contributions and meaningful collaborations.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ana-kabra-543056377/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-DB2777?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/>
-  </a>
-  <a href="https://github.com/anakabra16">
-    <img src="https://img.shields.io/badge/Follow_on_GitHub-831843?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub"/>
-  </a>
-</p>
 
 <h3 align="center">Think. Break. Learn. Secure.</h3>
 
 <p align="center">
-  <i>Made with curiosity, discipline and a little pink. ♡</i>
+  <i>Made with curiosity, discipline and a little pink.</i>
 </p>
 
-<!-- ==================== FOOTER ==================== -->
+<p align="center">
+  ♡ &nbsp; ✦ &nbsp; ♡
+</p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:F9A8D4,50:DB2777,100:831843&amp;height=120&amp;section=footer" alt="Pink footer"/>
+  <sub>END OF TRANSMISSION — ANA KABRA</sub>
 </p>
